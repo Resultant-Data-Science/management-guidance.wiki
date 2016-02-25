@@ -1,34 +1,34 @@
-This is an evolving list of R and Python packages that is used in KSMC data analytics team.
+This is an evolving list of R and Python packages that are used by the KSMC data analytics team.
 
-* Packages in R
+# R packages
 
-1. ksvm
-1. randomForest
-1. kohonen
-1. kernlab 
-1. igraph 
-1. dplyr
-1. plyr
-1. stringr
-1. lubridate
-1. data.table
-1. magrittr
-1. jsonlite
-1. caret
-1. rmarkdown
-1. knitr
-1. shiny for R
-1. RODBC
-1. e1071
-1. ggplot2
-1. Other Hadley Wickham tools
+- ksvm
+- randomForest
+- kohonen
+- kernlab 
+- igraph 
+- data.table
+- dplyr
+- plyr
+- stringr
+- lubridate
+- magrittr
+- caret
+- [pscl](https://cran.r-project.org/web/packages/pscl/vignettes/countreg.pdf) - The `zeroinf` function can be used to fit a zero-inflated negative binomial model to over-dispersed count data with an excessive number of zeroes
+- e1071
+- rmarkdown
+- knitr
+- shiny
+- RODBC
+- jsonlite
+- ggplot2
+- Other Hadley Wickham tools
 
-* Packages in Python
+# Python packages
 
-1. pandas
-1. scipy
-1. numpy
-1. matplotlib
-1. networkx
-1. scikit-learn
-
+- pandas
+- scipy
+- numpy
+- matplotlib
+- networkx
+- scikit-learn
